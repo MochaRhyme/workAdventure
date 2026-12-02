@@ -1,0 +1,15 @@
+{
+    "build": {
+        "preview": {
+            "android": { "buildType": "apk" },
+            "env": {
+                "EXPO_PUBLIC_API_URL": "https://workadventure-zvmo.onrender.com"
+            }
+        },
+        "production": {
+            "env": {
+                "EXPO_PUBLIC_API_URL": "https://workadventure-zvmo.onrender.com"
+            }
+        }
+    }
+}
