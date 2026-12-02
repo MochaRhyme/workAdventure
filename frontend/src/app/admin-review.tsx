@@ -248,6 +248,7 @@ export default function AdminReviewScreen() {
                         <TextInput
                             style={styles.modalInput}
                             placeholder="반려 사유를 입력하세요 (예: 부적절한 보스 이름)"
+                            placeholderTextColor="#888"
                             value={rejectReason}
                             onChangeText={setRejectReason}
                             multiline

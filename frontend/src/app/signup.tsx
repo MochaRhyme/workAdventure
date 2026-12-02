@@ -66,6 +66,7 @@ export default function SignupScreen() {
             <TextInput
                 style={[styles.input, isSubmitting && styles.inputDisabled]}
                 placeholder="사용할 유저 닉네임"
+                placeholderTextColor="#888"
                 value={username}
                 onChangeText={setUsername}
                 editable={!isSubmitting}
@@ -73,6 +74,7 @@ export default function SignupScreen() {
             <TextInput
                 style={[styles.input, isSubmitting && styles.inputDisabled]}
                 placeholder="비밀번호"
+                placeholderTextColor="#888"
                 value={password}
                 onChangeText={setPassword}
                 secureTextEntry
@@ -81,6 +83,7 @@ export default function SignupScreen() {
             <TextInput
                 style={[styles.input, isSubmitting && styles.inputDisabled]}
                 placeholder="비밀번호 확인"
+                placeholderTextColor="#888"
                 value={passwordConfirm}
                 onChangeText={setPasswordConfirm}
                 secureTextEntry

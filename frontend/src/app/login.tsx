@@ -54,10 +54,11 @@ export default function LoginScreen() {
 
     return (
         <View style={styles.container}>
-            <Text style={styles.title}>workAdventure 시작하기</Text>
+            <Text style={styles.title}>workAdventure 로그인</Text>
             <TextInput
                 style={[styles.input, isSubmitting && styles.inputDisabled]}
                 placeholder="유저 닉네임"
+                placeholderTextColor="#888"
                 value={username}
                 onChangeText={setUsername}
                 editable={!isSubmitting}
@@ -65,6 +66,7 @@ export default function LoginScreen() {
             <TextInput
                 style={[styles.input, isSubmitting && styles.inputDisabled]}
                 placeholder="비밀번호"
+                placeholderTextColor="#888"
                 value={password}
                 onChangeText={setPassword}
                 secureTextEntry

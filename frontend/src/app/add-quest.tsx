@@ -72,6 +72,7 @@ export default function AddQuestScreen() {
             <TextInput
                 style={styles.input}
                 placeholder="일일 퀘스트 입력"
+                placeholderTextColor="#888"
                 value={taskName}
                 onChangeText={setTaskName}
                 editable={!isSubmitting}

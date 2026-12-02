@@ -336,6 +336,7 @@ export default function CustomBossScreen() {
                 <TextInput
                     style={styles.input}
                     placeholder="예: 야근의 마왕"
+                    placeholderTextColor="#888"
                     value={name}
                     onChangeText={setName}
                     editable={!isSubmitting}
@@ -345,6 +346,7 @@ export default function CustomBossScreen() {
                 <TextInput
                     style={styles.input}
                     placeholder="2000"
+                    placeholderTextColor="#888"
                     keyboardType="numeric"
                     value={maxHp}
                     onChangeText={setMaxHp}
